@@ -1,7 +1,7 @@
 # Đầu thu HD HTVC giá sỉ lẻ toàn quốc sdt 0199/285.2885
 
 **Truyền hình cáp HTVC** là đài truyền hình cáp có giá cả và dịch vụ tốt nhất hiện nay trên toàn quốc. Chỉ với 50k/tháng, bạn và gia đình có thể thưởng thức hằng trăm kênh đặc sắc khác nhau với chất lượng chuẩn SD, HD siêu nét đủ mọi lĩnh vực: thể thao, giai trí, thông tin kinh tế, phim ảnh, âm nhạc, thiếu nhi,.... 
-Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE: 0199.285.2885. Xem hơn 100 kênh truyền hình phong phú, đặc sắc, nhiều thể loại hấp dẫn, trong đó có tới 40 kênh HD siêu sắc nét. Lắp đặt đầu thu HD HTVC rất nhanh, chỉ 24 giờ sau khi đăng ký. Hiện [truyền hình cáp htvc](http://www.truyenhinhcaphcm.net/2014/05/dang-ky-truyen-hinh-cap-htvc.html) TP.HCM đang có chương trình khuyến mãi rất hấp dẫn như sau:
+**Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE: 0199.285.2885**. Xem hơn 100 kênh truyền hình phong phú, đặc sắc, nhiều thể loại hấp dẫn, trong đó có tới 40 kênh HD siêu sắc nét. Lắp đặt đầu thu HD HTVC rất nhanh, chỉ 24 giờ sau khi đăng ký. Hiện [truyền hình cáp htvc](http://www.truyenhinhcaphcm.net/2014/05/dang-ky-truyen-hinh-cap-htvc.html) TP.HCM đang có chương trình khuyến mãi rất hấp dẫn như sau:
 
 **KHUYẾN MÃI LẮP ĐẦU THU HD HTVC THÁNG 08/2015**
 
@@ -49,7 +49,7 @@ STT Kênh Nội dung
 
 ![](http://1.bp.blogspot.com/-WU6Y7VQqZqo/U29sKc3RIJI/AAAAAAAAALE/5_xaq9b55E0/s1600/truyen-hinh-cap-htvc-2.jpg)
 
-**Lắp đầu thu HD HTVC xem truyền hình HD tẹt ga, chỉ...50k tháng, MIỄN PHÍ  1 ngay 1 Năm đầu tiên!**
+**Lắp đầu thu HD HTVC xem truyền hình HD tẹt ga, chỉ...50k tháng, MIỄN PHÍ ngay 1 Năm đầu tiên!**
 
 Do nhu cầu tăng cực cao tRONG hè 2015 này, Truyền hình cáp HTVC đưa ra cam kết lắp đặt [đầu thu hd htvc](http://www.truyenhinhcaphcm.net/2014/05/dau-thu-hd-truyen-hinh-cap-htvc.html) ngay trong ngày (không quá 24h) cho khách hàng trên quy mô toàn thành phố.Còn chờ gì nữa, nhấc máy và gọi cho chúng tôi ngay hôm nay để thưởng thức truyền hình HD hiện đại nhất hiện nay ! _Giá trên đã bao gồm thuế VAT 10%. Xuất hóa đơn đầy đủ cho công ty, cá nhân có nhu cầu._
 
