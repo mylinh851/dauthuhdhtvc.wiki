@@ -5,11 +5,13 @@ Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE:
 
 KHUYẾN MÃI LẮP ĐẦU THU HD HTVC THÁNG 08/2015
 
-**## - Khách hàng phải đang sử dụng truyền hình cáp HTVC**
+**
+ - Khách hàng phải đang sử dụng truyền hình cáp HTVC**
 **## - Phí đầu thu CHỈ CÒN : 600.000VNĐ, xem 160 kênh truyền hình KTS trong đó có 40 kênh chuẩn HD rất rõ nét !**
 **## - MIỄN PHÍ CƯỚC 1 NĂM đầu tiên !!**
 
-**# DANH MỤC KÊNH TRUYỀN HÌNH ĐỘ NÉT CAO HDTV**
+**
+ DANH MỤC KÊNH TRUYỀN HÌNH ĐỘ NÉT CAO HDTV**
 
 STT Kênh Nội dung
 
@@ -45,6 +47,7 @@ STT Kênh Nội dung
 * _30 HTVC - Phụ Nữ Giải trí tổng hợp dành cho phụ nữ_
 
 ![](http://1.bp.blogspot.com/-WU6Y7VQqZqo/U29sKc3RIJI/AAAAAAAAALE/5_xaq9b55E0/s1600/truyen-hinh-cap-htvc-2.jpg)
+
 **Lắp đầu thu HD HTVC xem truyền hình HD tẹt ga, chỉ...50k tháng, MIỄN PHÍ  1 ngay 1 Năm đầu tiên!**
 
 Do nhu cầu tăng cực cao tRONG hè 2015 này, Truyền hình cáp HTVC đưa ra cam kết lắp đặt [đầu thu hd htvc](http://www.truyenhinhcaphcm.net/2014/05/dau-thu-hd-truyen-hinh-cap-htvc.html) ngay trong ngày (không quá 24h) cho khách hàng trên quy mô toàn thành phố.Còn chờ gì nữa, nhấc máy và gọi cho chúng tôi ngay hôm nay để thưởng thức truyền hình HD hiện đại nhất hiện nay ! _Giá trên đã bao gồm thuế VAT 10%. Xuất hóa đơn đầy đủ cho công ty, cá nhân có nhu cầu._
