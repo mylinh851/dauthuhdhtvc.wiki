@@ -3,9 +3,8 @@
 **Truyền hình cáp HTVC** là đài truyền hình cáp có giá cả và dịch vụ tốt nhất hiện nay trên toàn quốc. Chỉ với 50k/tháng, bạn và gia đình có thể thưởng thức hằng trăm kênh đặc sắc khác nhau với chất lượng chuẩn SD, HD siêu nét đủ mọi lĩnh vực: thể thao, giai trí, thông tin kinh tế, phim ảnh, âm nhạc, thiếu nhi,.... 
 Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE: 0199.285.2885. Xem hơn 100 kênh truyền hình phong phú, đặc sắc, nhiều thể loại hấp dẫn, trong đó có tới 40 kênh HD siêu sắc nét. Lắp đặt đầu thu HD HTVC rất nhanh, chỉ 24 giờ sau khi đăng ký. Hiện [truyền hình cáp htvc](http://www.truyenhinhcaphcm.net/2014/05/dang-ky-truyen-hinh-cap-htvc.html) TP.HCM đang có chương trình khuyến mãi rất hấp dẫn như sau:
 
-KHUYẾN MÃI LẮP ĐẦU THU HD HTVC THÁNG 08/2015
+**KHUYẾN MÃI LẮP ĐẦU THU HD HTVC THÁNG 08/2015**
 
-**
  - Khách hàng phải đang sử dụng truyền hình cáp HTVC**
 **## - Phí đầu thu CHỈ CÒN : 600.000VNĐ, xem 160 kênh truyền hình KTS trong đó có 40 kênh chuẩn HD rất rõ nét !**
 **## - MIỄN PHÍ CƯỚC 1 NĂM đầu tiên !!**
