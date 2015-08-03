@@ -5,9 +5,9 @@ Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE:
 
 **KHUYẾN MÃI LẮP ĐẦU THU HD HTVC THÁNG 08/2015**
 
- - Khách hàng phải đang sử dụng truyền hình cáp HTVC**
-**## - Phí đầu thu CHỈ CÒN : 600.000VNĐ, xem 160 kênh truyền hình KTS trong đó có 40 kênh chuẩn HD rất rõ nét !**
-**## - MIỄN PHÍ CƯỚC 1 NĂM đầu tiên !!**
+ **- Khách hàng phải đang sử dụng truyền hình cáp HTVC**
+
+**- MIỄN PHÍ CƯỚC 1 NĂM đầu tiên !!**
 
 **
  DANH MỤC KÊNH TRUYỀN HÌNH ĐỘ NÉT CAO HDTV**
