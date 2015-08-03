@@ -7,6 +7,8 @@ Lắp đặt đầu thu HD HTVC truyền hình cáp TP.HCM , gọi ngay HOTLINE:
 
  **- Khách hàng phải đang sử dụng truyền hình cáp HTVC**
 
+** - Xem thả ga 160 kênh truyền hình KTS trong đó có 40 kênh chuẩn HD rất rõ nét như HOB HD, Star Movies HD, NGC HD, Bóng đá TV HD, Thể thao TV HD !**
+
 **- MIỄN PHÍ CƯỚC 1 NĂM đầu tiên !!**
 
 **
