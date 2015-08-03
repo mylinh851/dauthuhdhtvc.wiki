@@ -53,6 +53,6 @@ Do nhu cầu tăng cực cao tRONG hè 2015 này, Truyền hình cáp HTVC đưa
 
 _Qúy khách có nhu cầu lắp đặt Đầu thu HD HTVC , vui lòng liên hệ sđt HOTLINE 24/7: 0199 2852 885, chúng tôi sẽ lắp đặt đầu thu HD HTVC ngay trong vòng 24h, kể cả ngày thứ 7, chủ nhật._
 
-## **+ Liên hệ: Truyền hình cáp HTVC: 0908 220 932**
-## **+ Hotline HTVC TP.HCM: 0199 2852 885**
+##  **+ Liên hệ: Truyền hình cáp HTVC: 0908 220 932**
+##  **+ Hotline HTVC TP.HCM: 0199 2852 885**
 ## **+ Địa chỉ: 14 Đinh Tiên Hoàng, P. Bến Nghé, Q.1, Tp.HCM​**
